@@ -24,3 +24,5 @@ grootte: ~n^2
 1. kies willekeurig een van de toegestane patronen
 2. pak willekeurige routes
 3.. indien het doel uberhaubt toevoegen is, dan misschien de beste pakken.
+
+voor toevoegen: we moeten wel zorgen dat we ruimte hebben, dus misschien in de basisoplossing de tijds & capaciteit van de routes beperken, zodat we de vrijheid houden om dingen toe te voegen. Wat ook kan is in willekeurige route stoppen, en als over capaciteit / tijd gewoon een of meer nodes weghalen zodat we weer in tijd zitten.
