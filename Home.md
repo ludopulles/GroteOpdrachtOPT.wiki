@@ -7,3 +7,10 @@
 4. Wissel deze om.
 
 grootte: ~n^2, waar n het aantal nodes.
+
+## Move neighborhood
+1. Pak een willekeurige node 
+2. Haal hem uit de huidige route.
+3. Indien frequentie niet 1, plaats hem ergens willekeurig terug op dezelfde dag.
+4. Indien 1, plaats hem ergens willekeurig
+5. De optie om hem uberhaubt niet ergens te plaatsen mag ook (dus gewoon verwijderen)
