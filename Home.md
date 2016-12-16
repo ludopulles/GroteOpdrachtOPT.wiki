@@ -14,3 +14,13 @@ grootte: ~n^2, waar n het aantal nodes.
 3. Indien frequentie niet 1, plaats hem ergens willekeurig terug op dezelfde dag.
 4. Indien 1, plaats hem ergens willekeurig
 5. De optie om hem uberhaubt niet ergens te plaatsen mag ook (dus gewoon verwijderen)
+6. Optie om een node die je niet hebt toe te voegen kan ook.
+
+Alternatief op 3.: High-freq moving: verplaatst alle 2/3 nodes naar een andere geldige staat
+
+grootte: ~n^2
+
+# Toevoegen nodes met hogere frequentie:
+1. kies willekeurig een van de toegestane patronen
+2. pak willekeurige routes
+3.. indien het doel uberhaubt toevoegen is, dan misschien de beste pakken.
